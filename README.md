@@ -4,7 +4,6 @@
 <img src="https://img.shields.io/badge/STATUS-ACTIVE-00ff88?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/FOCUS-AI%20%26%20SOFTWARE-8a2be2?style=for-the-badge"/></div>---
 
-"> ABOUT_ME"
 
 <img align="right" width="300" src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExZ2V3eG1xOGx0dXJ6cXJ5aG5jYWx0dXl5a2Z3a3F6eWZ5eG9pYiZlcD12MV9naWQ.gif"/>
 
@@ -16,7 +15,7 @@
 
 <div align="center">💻 Languages
 
-<img src="https://skillicons.dev/icons?i=python,js,ts,html,css,java,cpp,bash&theme=dark"/>🤖 AI & Data
+<img src="https://skillicons.dev/icons?i=python,java, html, "/>🤖 AI & Data
 
 <img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow&theme=dark"/>⚙️ Tools & Environment
 
@@ -24,8 +23,7 @@
 
 <img src="https://skillicons.dev/icons?i=html,css,js,react,nodejs,nextjs&theme=dark"/></div>---
 
-"> DEVELOPMENT_TOOLS"
-
+"> DEVELOPMENT_TOOTool
 Tool| Purpose
 🧠 Python| AI, automation and backend
 ⚡ JavaScript| Interactive systems
@@ -44,7 +42,8 @@ Tool| Purpose
 <div align="center"><a href="https://github.com/SEU_USUARIO/ATOM">
 <img src="https://github-readme-stats.vercel.app/api/pin/?username=SEU_USUARIO&repo=ATOM&theme=tokyonight&hide_border=true&bg_color=050505&title_color=00e5ff&icon_color=00e5ff" />
 </a><a href="https://github.com/SEU_USUARIO/SEU_PROJETO">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=SEU_USUARIO&repo=SEU_PROJETO&theme=tokyonight&hide_border=true&bg_color=050505&title_color=00e5ff&icon_color=00e5ff" />
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=Albertwallis&repo=Atomonigh
+tnight&hide_border=true&bg_color=050505&title_color=00e5ff&icon_color=00e5ff" />
 </a></div>🤖 ATOM — Artificial Intelligence System
 
 «Personal AI system inspired by futuristic assistants such as JARVIS.»
