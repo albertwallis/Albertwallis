@@ -1,4 +1,4 @@
-⚡ "SYSTEM INITIALIZING..."
+
 
 <div align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:050505,50:101820,100:00e5ff&height=180&section=header&text=SYSTEM%20ONLINE&fontSize=42&fontColor=00e5ff&animation=fadeIn&fontAlignY=35&desc=Artificial%20Intelligence%20%7C%20Software%20%7C%20Cyber%20Technology&descAlignY=58&descSize=16" width="100%"/><br><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=00E5FF&center=true&vCenter=true&width=750&lines=Initializing+neural+interface...;Loading+developer+profile...;Connecting+to+GitHub+core...;Artificial+intelligence+systems+online...;Welcome+to+my+digital+workspace." alt="Typing Animation"/><br><img src="https://img.shields.io/badge/SYSTEM-ONLINE-00e5ff?style=for-the-badge&logo=probot&logoColor=white"/>
 <img src="https://img.shields.io/badge/STATUS-ACTIVE-00ff88?style=for-the-badge"/>
