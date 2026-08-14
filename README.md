@@ -6,28 +6,7 @@
 
 "> ABOUT_ME"
 
-<img align="right" width="300" src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExZ2V3eG1xOGx0dXJ6cXJ5aG5jYWx0dXl5a2Z3a3F6eWZ5eG9pYiZlcD12MV9naWQ.gif"/>╔══════════════════════════════════════════════╗
-║              DEVELOPER PROFILE              ║
-╠══════════════════════════════════════════════╣
-║ NAME      : SEU_NOME                         ║
-║ ROLE      : Developer / AI Enthusiast        ║
-║ LOCATION  : Brazil 🇧🇷                       ║
-║ STATUS    : Building the future...           ║
-║ SYSTEM    : ATOM                             ║
-╚══════════════════════════════════════════════╝
-
-Sou um desenvolvedor apaixonado por tecnologia, programação, inteligência artificial e interfaces futuristas.
-
-Gosto de transformar ideias em sistemas reais, explorar novas tecnologias e criar experiências digitais que parecem ter saído de um filme de ficção científica.
-
-Meu objetivo é construir projetos que combinem:
-
-- 🤖 Inteligência Artificial
-- 💻 Desenvolvimento de Software
-- 🧠 Automação
-- ⚡ Interfaces futuristas
-- 🌐 Sistemas inteligentes
-- 🛰️ Integração entre dispositivos
+<img align="right" width="300" src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExZ2V3eG1xOGx0dXJ6cXJ5aG5jYWx0dXl5a2Z3a3F6eWZ5eG9pYiZlcD12MV9naWQ.gif"/>
 
 «""The future is not something we enter. The future is something we create.""»
 
@@ -80,21 +59,6 @@ Current concepts:
 [ ] Advanced AI core
 [ ] Device integration
 [ ] Smart-home control
-[ ] Multi-platform architecture
-
----
-
-"> CURRENT_MISSION"
-
-┌──[ USER@GITHUB ]
-└──$ ./mission.exe
-
-[01] ████████████████████ 100%  Learn Python
-[02] ███████████████░░░░░  75%  Build AI systems
-[03] ████████████░░░░░░░░  60%  Advanced programming
-[04] █████████░░░░░░░░░░░  45%  Cyber technology
-[05] ███████░░░░░░░░░░░░░  35%  Machine Learning
-[06] ████░░░░░░░░░░░░░░░░  20%  Build the future
 
 STATUS: PROCESSING...
 
