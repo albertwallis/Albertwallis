@@ -50,7 +50,7 @@
 
 🔴 "> ACTIVITY_MONITOR"
 
-<div align="center"><img src="https://github-readme-activity-graph.vercel.app/graph?username=albertwalllis&bg_color=050000&color=ff2020&line=ff0000&point=ffffff&area=true&hide_border=true&custom_title=SYSTEM%20ACTIVITY%20MONITOR" width="95%"/></div>---
+<div align="center"><img src="https://github-readme-activity-graph.vercel.app/graph?username=albertwallis&bg_color=050000&color=ff2020&line=ff0000&point=ffffff&area=true&hide_border=true&custom_title=SYSTEM%20ACTIVITY%20MONITOR" width="95%"/></div>---
 
 🔴 "> ACHIEVEMENTS"
 
