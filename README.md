@@ -5,7 +5,7 @@
 <img src="https://img.shields.io/badge/PROTOCOL-ATOM-ff2020?style=for-the-badge"/></div>---
 
 
-<div align="center">"⚠ SYSTEM INITIALIZATION COMPLETE"
+<div align="center">"
 
 </div>---
 
@@ -26,14 +26,6 @@
 <img src="https://img.shields.io/badge/Python-FF0000?style=for-the-badge&logo=python&logoColor=white"/>
 <img src="https://img.shields.io/badge/HTML5-FF0000?style=for-the-badge&logo=html5&logoColor=white"/></div>---
 
-🔴 "> TECHNOLOGY_STACK"
-
-<div align="center">TECHNOLOGY| PURPOSE
-☕ Java| Software Development
-🟨 JavaScript| Web & Interactive Systems
-🐍 Python| AI & Automation
-🌐 HTML| Web Interfaces
-
 </div>---
 
 🔴 "> MAIN_PROJECT"
@@ -50,7 +42,7 @@
 
 🔴 "> CURRENT_OBJECTIVES"
 
-┌──[ USER@GITHUB ]
+┌──[ albertwallis ]
 └──$ ./current_mission.sh
 
 [01] ████████████████████ 100%  LEARN PROGRAMMING
