@@ -38,41 +38,27 @@
 
 ---
 
-🔴 "> CURRENT_OBJECTIVES"
 
-┌──[ albertwallis ]
-└──$ ./current_mission.sh
-
-[01] ████████████████████ 100%  LEARN PROGRAMMING
-[02] █████████████████░░░  85%  BUILD ATOM
-[03] ██████████████░░░░░░  70%  ARTIFICIAL INTELLIGENCE
-[04] ███████████░░░░░░░░░  55%  ADVANCED SYSTEMS
-[05] ████████░░░░░░░░░░░░  40%  AUTOMATION
-[06] █████░░░░░░░░░░░░░░░  25%  FUTURISTIC TECHNOLOGY
-
-STATUS: LEARNING...
-CORE: DEVELOPING...
-MISSION: BUILD THE FUTURE.
 
 ---
 
 🔴 "> GITHUB_STATS"
 
-<div align="center"><img height="180" src="https://github-readme-stats.vercel.app/api?username=SEU_USUARIO&show_icons=true&theme=dark&hide_border=true&bg_color=050000&title_color=ff2020&icon_color=ff0000&text_color=ffffff"/><img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SEU_USUARIO&layout=compact&theme=dark&hide_border=true&bg_color=050000&title_color=ff2020&text_color=ffffff"/><br><br>
+<div align="center"><img height="180" src="https://github-readme-stats.vercel.app/api?username=albertwallis&show_icons=true&theme=dark&hide_border=true&bg_color=050000&title_color=ff2020&icon_color=ff0000&text_color=ffffff"/><img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=albertwallis&layout=compact&theme=dark&hide_border=true&bg_color=050000&title_color=ff2020&text_color=ffffff"/><br><br>
 
-<img src="https://streak-stats.demolab.com?user=SEU_USUARIO&theme=dark&hide_border=true&background=050000&ring=ff0000&fire=ff2020&currStreakLabel=ff2020&sideLabels=ffffff&dates=888888"/></div>---
+<img src="https://streak-stats.demolab.com?user=albertwallis&theme=dark&hide_border=true&background=050000&ring=ff0000&fire=ff2020&currStreakLabel=ff2020&sideLabels=ffffff&dates=888888"/></div>---
 
 🔴 "> ACTIVITY_MONITOR"
 
-<div align="center"><img src="https://github-readme-activity-graph.vercel.app/graph?username=SEU_USUARIO&bg_color=050000&color=ff2020&line=ff0000&point=ffffff&area=true&hide_border=true&custom_title=SYSTEM%20ACTIVITY%20MONITOR" width="95%"/></div>---
+<div align="center"><img src="https://github-readme-activity-graph.vercel.app/graph?username=albertwalllis&bg_color=050000&color=ff2020&line=ff0000&point=ffffff&area=true&hide_border=true&custom_title=SYSTEM%20ACTIVITY%20MONITOR" width="95%"/></div>---
 
 🔴 "> ACHIEVEMENTS"
 
-<div align="center"><img src="https://github-profile-trophy.vercel.app/?username=SEU_USUARIO&theme=radical&no-frame=true&no-bg=true&margin-w=8&row=1"/></div>---
+<div align="center"><img src="https://github-profile-trophy.vercel.app/?username=albertwallis&theme=radical&no-frame=true&no-bg=true&margin-w=8&row=1"/></div>---
 
 🔴 "> CONTRIBUTION_MATRIX"
 
-<div align="center"><img src="https://raw.githubusercontent.com/SEU_USUARIO/SEU_USUARIO/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Snake Contribution Animation"/></div>---
+<div align="center"><img src="https://raw.githubusercontent.com/albertwallis/albertwallis/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Snake Contribution Animation"/></div>---
 
 🔴 "> PROJECTS"
 
@@ -80,11 +66,11 @@ MISSION: BUILD THE FUTURE.
 
 🔴 "> SOCIAL_NETWORK"
 
-<div align="center"><a href="https://github.com/SEU_USUARIO">
+<div align="center"><a href="https://github.com/albertwallis">
 <img src="https://img.shields.io/badge/GitHub-050000?style=for-the-badge&logo=github&logoColor=ff0000"/>
 </a><a href="https://www.linkedin.com/in/SEU_USUARIO">
 <img src="https://img.shields.io/badge/LinkedIn-050000?style=for-the-badge&logo=linkedin&logoColor=ff0000"/>
-</a><a href="https://instagram.com/SEU_USUARIO">
+</a><a href="https://instagram.com/skk.silvazz">
 <img src="https://img.shields.io/badge/Instagram-050000?style=for-the-badge&logo=instagram&logoColor=ff0000"/>
 </a><a href="mailto:SEU_EMAIL">
 <img src="https://img.shields.io/badge/EMAIL-050000?style=for-the-badge&logo=gmail&logoColor=ff0000"/>
