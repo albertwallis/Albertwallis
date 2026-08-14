@@ -9,8 +9,6 @@
 
 </div>---
 
-🔴 "> ABOUT_ME"
-
 <img align="right" width="280" src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExZ2V3eG1xOGx0dXJ6cXJ5aG5jYWx0dXl5a2Z3a3F6eWZ5eG9pYiZlcD12MV9naWQ.gif"/>Meu principal projeto atualmente é o ATOM, um sistema de inteligência artificial inspirado em assistentes futuristas como JARVIS.
 
 «""The future is built, not predicted.""»
