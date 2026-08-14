@@ -5,73 +5,6 @@
 <img src="https://img.shields.io/badge/PROTOCOL-ATOM-4B0082?style=for-the-badge"/></div>---
 
 
-"~/profile/about_me.py"
-
-class Developer:
-
-    name = "Albert wallis"
-    location = "Brazil"
-    role = "Developer"
-    system = "ATOM"
-
-    interests = [
-        "Artificial Intelligence",
-        "Games",
-        "Software Development",
-        "Automation",
-        "sites",
-        
-    ]
-
-    status = "ONLINE"
-
-    def mission(self):
-        return "BUILD_THE_FUTURE"
-
----
-
-"~/system/identity"
-
-$ whoami
-
-developer@atom:~$ Albert_Wallis
-
-$ cat /system/profile
-
-NAME       = "Albert wallis"
-ROLE       = "DEVELOPER"
-LOCATION   = "BRAZIL"
-SYSTEM     = "ATOM"
-STATUS     = "ONLINE"
-MISSION    = "BUILD_THE_FUTURE"
-
----
-
-"~/languages"
-
-SUPPORTED_LANGUAGES = {
-
-    "Java": {
-        "type": "Programming Language",
-        "focus": "Software Development"
-    },
-
-    "JavaScript": {
-        "type": "Programming Language",
-        "focus": "Web Development"
-    },
-
-    "Python": {
-        "type": "Programming Language",
-        "focus": "AI / Automation"
-    },
-
-    "HTML": {
-        "type": "Markup Language",
-        "focus": "Web Interfaces"
-    }
-}
-
 <div align="center"><img src="https://skillicons.dev/icons?i=java,js,python,html&theme=dark"/><br><br>
 
 <img src="https://img.shields.io/badge/Java-8A2BE2?style=for-the-badge&logo=openjdk&logoColor=white"/>
@@ -84,49 +17,6 @@ SUPPORTED_LANGUAGES = {
 <img src="https://streak-stats.demolab.com?user=albertwallis&theme=dark&hide_border=true&background=08000F&ring=8A2BE2&fire=BF5FFF&currStreakLabel=BF5FFF&sideLabels=FFFFFF&dates=888888"/></div>---
 
 div align="center"><img src="https://github-readme-activity-graph.vercel.app/graph?username=albertwallis&bg_color=08000F&color=BF5FFF&line=8A2BE2&point=FFFFFF&area=true&hide_border=true&custom_title=ATOM%20ACTIVITY%20MONITOR" width="95%"/></div>---
-
-"~/github/trophies"
-
-> SCANNING_ACHIEVEMENTS...
-> ACCESSING_GITHUB_TROPHY_DATABASE...
-> DISPLAYING_RESULTS...
-
-<div align="center"><img src="https://github-profile-trophy.vercel.app/?username=albertwallis&theme=discord&no-frame=true&no-bg=true&margin-w=8&row=1"/></div>---
-
-"~/github/contributions"
-
-$ ./render_contribution_matrix
-
-INITIALIZING...
-LOADING CONTRIBUTIONS...
-GENERATING NEURAL ACTIVITY MAP...
-
-<div align="center"><img src="https://raw.githubusercontent.com/albertwallis/albertwallis/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub Contribution Snake"/></div>SNAKE_ENGINE = "ACTIVE"
-SOURCE       = "GITHUB_CONTRIBUTIONS"
-RENDER_MODE  = "DARK"
-STATUS       = "WAITING_FOR_ACTION"
-
----
-
-"~/projects"
-
-projects = {
-
-    "ATOM": {
-        "type": "Artificial Intelligence",
-        "status": "ACTIVE"
-    },
-
-    "PROJECT_02": {
-        "type": "Software",
-        "status": "DEVELOPMENT"
-    },
-
-    "PROJECT_03": {
-        "type": "Experimental",
-        "status": "RESEARCH"
-    }
-}
 
 <div align="center"><a href="https://github.com/albertwallis/ATOM">
 <img src="https://github-readme-stats.vercel.app/api/pin/?username=albertwallis&repo=ATOM&theme=dark&hide_border=true&bg_color=08000F&title_color=BF5FFF&icon_color=8A2BE2&text_color=FFFFFF"/>
